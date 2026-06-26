@@ -191,68 +191,78 @@
   <section class="section" id="projetos">
     <div class="container">
       <h2 class="section-title">Projetos <span class="accent"> Principais</span></h2>
-      <div class="projects-grid">
+      <div class="carousel-container">
+        <button class="carousel-btn" id="proj-prev" disabled aria-label="Anterior">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="carousel-viewport">
+          <div class="carousel-track" id="proj-track">
 
-        <div class="project-card">
-          <div class="project-top">
-            <i class="fas fa-folder-open project-folder"></i>
-            <div class="project-links">
-              <a href="https://github.com/GuiCoder-Dev/fdmcadastros" title="GitHub" target="_blank"><i
-                  class="fab fa-github"></i></a>
-              <a href="#" title="Ver Prints" onclick="openGallery(event, 'fdmcadastros')"><i
-                  class="fas fa-images"></i></a>
+            <div class="project-card">
+              <div class="project-top">
+                <i class="fas fa-folder-open project-folder"></i>
+                <div class="project-links">
+                  <a href="https://github.com/GuiCoder-Dev/fdmcadastros" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                  <a href="#" title="Ver Prints" onclick="openGallery(event, 'fdmcadastros')"><i class="fas fa-images"></i></a>
+                </div>
+              </div>
+              <h3 class="project-title">FdMCadastros</h3>
+              <p class="project-desc">Um sistema web completo de cadastro de alunos e gerenciamento de mensalidades, visando organizar e controlar alunos e seus pagamentos.</p>
+              <div class="project-tags">
+                <span>Kotlin</span><span>Spring Boot</span><span>MySQL</span><span>JWT</span><span>React</span><span>JavaScript</span><span>API RESTful</span>
+              </div>
             </div>
-          </div>
-          <h3 class="project-title">FdMCadastros</h3>
-          <p class="project-desc">Um sistema web completo de cadastro de alunos e gerenciamento de mensalidades, visando
-            organizar e controlar alunos e seus pagamentos.</p>
-          <div class="project-tags">
-            <span>Kotlin</span><span>Spring
-              Boot</span><span>MySQL</span><span>JWT</span><span>React</span><span>JavaScript</span><span>API
-              RESTful</span>
+
+            <div class="project-card">
+              <div class="project-top">
+                <i class="fas fa-folder-open project-folder"></i>
+                <div class="project-links">
+                  <a href="https://github.com/GuiCoder-Dev/nutspoker" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                  <a href="#" title="Ver Prints" onclick="openGallery(event, 'nutspoker')"><i class="fas fa-images"></i></a>
+                </div>
+              </div>
+              <h3 class="project-title">NutsPoker</h3>
+              <p class="project-desc">Este projeto consiste em um site com funcionalidades para jogar o jogo de cartas "Poker", com um timer e um sistema de tabelas para cadastro dos jogadores.</p>
+              <div class="project-tags">
+                <span>Kotlin</span><span>Spring Boot</span><span>MySQL</span><span>UUID</span><span>React</span><span>JavaScript</span><span>API RESTful</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-top">
+                <i class="fas fa-folder-open project-folder"></i>
+                <div class="project-links">
+                  <a href="https://github.com/GuiCoder-Dev/carteirafiis" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                  <a href="#" title="Ver Prints" onclick="openGallery(event, 'carteirafiis')"><i class="fas fa-images"></i></a>
+                </div>
+              </div>
+              <h3 class="project-title">CarteiraFIIs</h3>
+              <p class="project-desc">Aplicação para gerenciar e acompanhar uma carteira de Fundos de Investimento Imobiliário (FIIs), com visualização de ativos e acompanhamento de proventos.</p>
+              <div class="project-tags">
+                <span>Java</span><span>Spring Boot</span><span>MySQL</span><span>API RESTful</span><span>Resend</span><span>React</span><span>JWT</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-top">
+                <i class="fas fa-folder-open project-folder"></i>
+                <div class="project-links">
+                  <a href="https://github.com/GuiCoder-Dev/OnePieceChatAI" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                  <a href="#" title="Ver Prints" onclick="openGallery(event, 'onepieceai')"><i class="fas fa-images"></i></a>
+                </div>
+              </div>
+              <h3 class="project-title">OnePieceAI</h3>
+              <p class="project-desc">Um chat temático de One Piece com inteligência artificial, dividido em três sessões interativas.</p>
+              <div class="project-tags">
+                <span>Java</span><span>Spring Boot</span><span>SpringAI</span><span>React</span><span>JavaScript</span><span>API RESTful</span>
+              </div>
+            </div>
+
           </div>
         </div>
-
-        <div class="project-card">
-          <div class="project-top">
-            <i class="fas fa-folder-open project-folder"></i>
-            <div class="project-links">
-              <a href="https://github.com/GuiCoder-Dev/nutspoker" title="GitHub" target="_blank"><i
-                  class="fab fa-github"></i></a>
-              <a href="#" title="Ver Prints" onclick="openGallery(event, 'nutspoker')"><i class="fas fa-images"></i></a>
-            </div>
-          </div>
-          <h3 class="project-title">NutsPoker</h3>
-          <p class="project-desc">Este projeto consiste em um site com funcionalidades para jogar o jogo de cartas
-            "Poker",
-            com um timer e um sistema de tabelas para cadastro dos jogadores.</p>
-          <div class="project-tags">
-            <span>Kotlin</span><span>Spring
-              Boot</span><span>MySQL</span><span>UUID</span><span>React</span><span>JavaScript</span><span>API
-              RESTful</span>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-top">
-            <i class="fas fa-folder-open project-folder"></i>
-            <div class="project-links">
-              <a href="https://github.com/GuiCoder-Dev/OnePieceChatAI" title="GitHub" target="_blank"><i
-                  class="fab fa-github"></i></a>
-              <a href="#" title="Ver Prints" onclick="openGallery(event, 'onepieceai')"><i
-                  class="fas fa-images"></i></a>
-            </div>
-          </div>
-          <h3 class="project-title">OnePieceAI</h3>
-          <p class="project-desc">Um chat temático de One Piece com inteligência artificial, dividido em três sessões
-            interativas.</p>
-          <div class="project-tags">
-            <span>Java</span><span>Spring
-              Boot</span><span>SpringAI</span><span>React</span><span>JavaScript</span><span>API
-              RESTful</span>
-          </div>
-        </div>
-
+        <button class="carousel-btn" id="proj-next" aria-label="Próximo">
+          <i class="fas fa-chevron-right"></i>
+        </button>
       </div>
       <div class="projects-more">
         <a href="https://github.com/GuiCoder-Dev" target="_blank" class="btn btn-outline">
@@ -365,13 +375,16 @@
         'img/nutspoker/nutspoker02.png',
         'img/nutspoker/nutspoker03.png'
       ],
+      'carteirafiis': [
+        'img/carteirafiis/1.png',
+        'img/carteirafiis/2.png',
+        'img/carteirafiis/3.png',
+        'img/carteirafiis/4.png',
+        'img/carteirafiis/5.png'
+      ],
       'onepieceai': [
         'img/onepieceai/onepieceai01.png',
         'img/onepieceai/onepieceai02.png',
-        'img/onepieceai/onepieceai03.png',
-        'img/onepieceai/onepieceai04.png',
-        'img/onepieceai/onepieceai05.png',
-        'img/onepieceai/onepieceai06.png',
         'img/onepieceai/onepieceai07.png'
       ]
     };
@@ -440,6 +453,36 @@
         }
       });
     });
+
+    // carousel de projetos
+    (function () {
+      const track = document.getElementById('proj-track');
+      const prevBtn = document.getElementById('proj-prev');
+      const nextBtn = document.getElementById('proj-next');
+      let index = 0;
+      const GAP = 24; // 1.5rem
+
+      function visibleCount() { return window.innerWidth <= 768 ? 1 : 3; }
+      function maxIndex() { return track.children.length - visibleCount(); }
+      function getCardWidth() {
+        const n = visibleCount();
+        return (track.parentElement.offsetWidth - (n - 1) * GAP) / n;
+      }
+      function update() {
+        const max = maxIndex();
+        if (index > max) index = max;
+        if (index < 0) index = 0;
+        const w = getCardWidth();
+        Array.from(track.children).forEach(c => { c.style.width = w + 'px'; });
+        track.style.transform = `translateX(-${index * (w + GAP)}px)`;
+        prevBtn.disabled = index === 0;
+        nextBtn.disabled = index === max;
+      }
+      prevBtn.addEventListener('click', () => { if (index > 0) { index--; update(); } });
+      nextBtn.addEventListener('click', () => { if (index < maxIndex()) { index++; update(); } });
+      window.addEventListener('resize', update);
+      update();
+    })();
   </script>
 
   <div id="galleryModal" class="modal">
